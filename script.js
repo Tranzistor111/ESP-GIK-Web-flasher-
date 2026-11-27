@@ -1,7 +1,7 @@
 const FIRMWARE_FILES = [
     {
         path: "sketch_aug15a.ino.bootloader.bin",
-        address: 0x0000,
+        address: 0x0,
         name: 'Bootloader'
     },
     {
